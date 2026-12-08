@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+/odoo.conf
+__pycache__/
+*.pyc
+/evidence/
+/backups/
